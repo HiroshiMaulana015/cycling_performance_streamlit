@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Wed Dec 16 21:30:04 2026
-
-@author: user
-"""
-
 # Pro Cycling Race Outcome Classifier (Finished vs. DNF)
 
 **Student Name:** Hiroshi Maulana  
@@ -22,7 +15,7 @@ This interactive Streamlit web application walks through a complete, leakage-fre
 
 ## How to Run Locally
 ```bash
-git clone [https://github.com/](https://github.com/)HiroshiMaulana015/cycling_performance_streamlit.git
+git clone https://github.com/](https://github.com/)HiroshiMaulana015/cycling_performance_streamlit.git
 cd cycling_performance_streamlit
 pip install -r requirements.txt
 streamlit run app.py
